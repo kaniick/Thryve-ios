@@ -98,7 +98,7 @@ final class PushRegistrar {
         guard enabled, let api else { return }
         unitPush = .registering
         let registration = DeviceRegistration(deviceId: deviceId, name: UIDevice.current.name, token: token,
-                                              environment: PushToken.environment, bundleId: Bundle.main.bundleIdentifier ?? "com.thryve.app")
+                                              environment: PushToken.environment, bundleId: Bundle.main.bundleIdentifier ?? "com.thryvehydroponics.app")
         do {
             let status = try await api.registerDevice(registration)
             let push = status.apnsConfigured && token != nil

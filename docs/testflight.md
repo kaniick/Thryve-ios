@@ -19,19 +19,15 @@ with the same Apple ID.
 developer.apple.com › Account › Membership details › **Team ID** (10 characters,
 like `A1B2C3D4E5`). This is `APPLE_TEAM_ID`.
 
-### 2. Register the bundle IDs (optional, CI can do it)
+### 2. Register the bundle IDs (already done)
 
-The build registers them itself the first time, but you can create them first at
-developer.apple.com › Certificates, Identifiers & Profiles › Identifiers › **+** ›
-App IDs › App:
+The App IDs in this project, already registered in the Apple Developer account:
 
-- `com.thryve.app`, with **Push Notifications** checked.
-- `com.thryve.app.widgets` (the Live Activity extension), no extra capabilities.
+- `com.thryvehydroponics.app`, with **Push Notifications** checked.
+- `com.thryvehydroponics.app.widgets` (the Live Activity extension), no extra capabilities.
 
-If `com.thryve.app` is taken, pick your own (for example
-`com.yourname.thryve`), change `bundleIdPrefix`/`PRODUCT_BUNDLE_IDENTIFIER` in
-`project.yml` (and `com.thryve.app.widgets` to match), and use the same bundle ID
-for the unit's APNs settings.
+No App Group is used, so you don't need to register one. The TestFlight workflow
+can also create these identifiers on first upload if they are missing.
 
 ### 3. Create the app record
 
@@ -41,7 +37,7 @@ App Store Connect › Apps › **+** › New App:
 - Name: Thryve (it must be unique on the App Store; if it's taken, try
   "Thryve Garden". This name isn't shown under the icon)
 - Primary language: English (U.S.)
-- Bundle ID: `com.thryve.app`
+- Bundle ID: `com.thryvehydroponics.app`
 - SKU: `thryve-ios` (anything)
 - User access: Full access
 
@@ -93,5 +89,5 @@ name `Thryve push`, check **Apple Push Notifications service (APNs)**, environme
 **Sandbox & Production**, Continue › Register › Download `AuthKey_YYYYYYYYYY.p8`.
 
 Paste it into the unit's web page under Settings › Notifications › iPhone (APNs)
-with its Key ID, your Team ID and bundle ID `com.thryve.app`. See
+with its Key ID, your Team ID and bundle ID `com.thryvehydroponics.app`. See
 [notifications.md](notifications.md).

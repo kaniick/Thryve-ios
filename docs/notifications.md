@@ -60,9 +60,9 @@ Core endpoints the app uses (tRPC, `/api/trpc`):
 | `notifications.devices.test {deviceId}` | `{sent, via: "apns" \| "feed"}` |
 | `notifications.activities.register {deviceId, kind: "start" \| "update", activityId, token, environment}` | Live Activity push-to-start and update tokens |
 
-Pushes core sends: `apns-push-type: alert` to topic `com.thryve.app` with
+Pushes core sends: `apns-push-type: alert` to topic `com.thryvehydroponics.app` with
 `aps.category` `THRYVE_ALERT` (with `alertId`) or `THRYVE_EVENT`, and
-`apns-push-type: liveactivity` to `com.thryve.app.push-type.liveactivity`
+`apns-push-type: liveactivity` to `com.thryvehydroponics.app.push-type.liveactivity`
 with `content-state` `{startedAt, endsAt, powerPct, softStartS, running, fault}`
 (Unix seconds) and, for push-to-start, `attributes-type: "WateringAttributes"`.
 

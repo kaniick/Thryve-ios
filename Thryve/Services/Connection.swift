@@ -99,7 +99,7 @@ final class Connection {
 
 /// One generic-password item holding the unit's API key.
 struct KeyStore: Sendable {
-    var service = "com.thryve.app.apikey"
+    var service = "com.thryvehydroponics.app.apikey"
 
     func get() -> String? {
         let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: service,

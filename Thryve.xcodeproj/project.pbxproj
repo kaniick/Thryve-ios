@@ -518,7 +518,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thryve.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thryvehydroponics.app;
 				PRODUCT_NAME = Thryve;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -605,7 +605,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thryve.app.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thryvehydroponics.app.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Thryve.app/Thryve";
@@ -693,7 +693,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thryve.app;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thryvehydroponics.app;
 				PRODUCT_NAME = Thryve;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -713,7 +713,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thryve.app.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thryvehydroponics.app.widgets;
 				PRODUCT_NAME = ThryveWidgets;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -731,7 +731,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thryve.app.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thryvehydroponics.app.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Thryve.app/Thryve";
@@ -751,7 +751,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thryve.app.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thryvehydroponics.app.widgets;
 				PRODUCT_NAME = ThryveWidgets;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;

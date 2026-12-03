@@ -10,7 +10,7 @@ import UserNotifications
 /// APNs, the feed only advances its cursor so nothing shows twice.
 @MainActor
 final class UnitNotifier {
-    static let refreshTaskID = "com.thryve.app.refresh"
+    static let refreshTaskID = "com.thryvehydroponics.app.refresh"
 
     private let unitKey: String
     private let defaults: UserDefaults
