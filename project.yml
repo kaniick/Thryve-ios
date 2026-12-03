@@ -1,6 +1,6 @@
 name: Thryve
 options:
-  bundleIdPrefix: com.thryve
+  bundleIdPrefix: com.thryvehydroponics
   deploymentTarget:
     iOS: "26.0"
   xcodeVersion: "26"
@@ -29,7 +29,7 @@ targets:
       - target: ThryveWidgets
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.thryve.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.thryvehydroponics.app
         INFOPLIST_FILE: Thryve/Info.plist
         # Push Notifications. Needs a paid Apple Developer team; with a free personal
         # team, clear this setting to build (notifications then fall back to background checks).
@@ -54,7 +54,7 @@ targets:
       - path: Thryve/LiveActivity/StopPumpIntent.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.thryve.app.widgets
+        PRODUCT_BUNDLE_IDENTIFIER: com.thryvehydroponics.app.widgets
         INFOPLIST_FILE: ThryveWidgets/Info.plist
         INFOPLIST_KEY_CFBundleDisplayName: Thryve
         SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) THRYVE_WIDGET"
@@ -73,7 +73,7 @@ targets:
       - target: Thryve
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.thryve.app.tests
+        PRODUCT_BUNDLE_IDENTIFIER: com.thryvehydroponics.app.tests
 
 schemes:
   Thryve:

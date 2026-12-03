@@ -304,8 +304,8 @@ final class CoreClient: ThryveAPI {
 }
 
 enum Log {
-    static let network = Logger(subsystem: "com.thryve.app", category: "network")
-    static let discovery = Logger(subsystem: "com.thryve.app", category: "discovery")
-    static let stream = Logger(subsystem: "com.thryve.app", category: "stream")
-    static let notify = Logger(subsystem: "com.thryve.app", category: "notifications")
+    static let network = Logger(subsystem: "com.thryvehydroponics.app", category: "network")
+    static let discovery = Logger(subsystem: "com.thryvehydroponics.app", category: "discovery")
+    static let stream = Logger(subsystem: "com.thryvehydroponics.app", category: "stream")
+    static let notify = Logger(subsystem: "com.thryvehydroponics.app", category: "notifications")
 }

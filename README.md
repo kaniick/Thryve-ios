@@ -48,12 +48,11 @@ xcodegen generate          # after adding or moving files; commit the regenerate
 open Thryve.xcodeproj
 ```
 
-Signing: the bundle IDs are `com.thryve.app` and `com.thryve.app.widgets` (the Live
+Signing: the bundle IDs are `com.thryvehydroponics.app` and `com.thryvehydroponics.app.widgets` (the Live
 Activity extension) and `DEVELOPMENT_TEAM` is blank. Push needs a paid team; with a free
 personal team, clear Code Signing Entitlements (see [docs/notifications.md](docs/notifications.md)). To run on a
 device, pick your own team under Signing & Capabilities (or set `DEVELOPMENT_TEAM` in
-`project.yml` and regenerate). If `com.thryve.app` is taken in your account, change
-`PRODUCT_BUNDLE_IDENTIFIER` in `project.yml` and regenerate.
+`project.yml` and regenerate).
 
 ```sh
 xcodebuild test -project Thryve.xcodeproj -scheme Thryve \

@@ -69,7 +69,7 @@ private func item(_ id: Int, alert: Int? = nil) -> FeedItem {
     }
 
     @Test func registrationEncodesForCore() throws {
-        let reg = DeviceRegistration(deviceId: "d1", name: "iPhone", token: nil, environment: "sandbox", bundleId: "com.thryve.app")
+        let reg = DeviceRegistration(deviceId: "d1", name: "iPhone", token: nil, environment: "sandbox", bundleId: "com.thryvehydroponics.app")
         let json = try #require(try JSONSerialization.jsonObject(with: JSONEncoder().encode(reg)) as? [String: Any])
         #expect(json["platform"] as? String == "ios")
         #expect(json["token"] == nil)
@@ -110,7 +110,7 @@ private func item(_ id: Int, alert: Int? = nil) -> FeedItem {
 
     @Test func registersTheDevice() async throws {
         let session = StubProtocol.session("register") { _ in (200, #"{"result":{"data":{"json":{"apnsConfigured":true}}}}"#) }
-        let reg = DeviceRegistration(deviceId: "d1", name: "iPhone", token: "ab12", environment: "production", bundleId: "com.thryve.app")
+        let reg = DeviceRegistration(deviceId: "d1", name: "iPhone", token: "ab12", environment: "production", bundleId: "com.thryvehydroponics.app")
         let status = try await CoreClient(baseURL: base, session: session).registerDevice(reg)
         #expect(status.apnsConfigured)
         let req = try #require(StubProtocol.requests("register").first)
